@@ -8,6 +8,7 @@
 PhyTec PhyWave KW2x        | 4
 802.15.4 RasPi Transceiver | 
 Micro-USB Cable            | 4
+ServoMotor                 | 
 
 ## Team SmartWindow
 
@@ -17,3 +18,4 @@ Micro-USB Cable            | 4
 PhyTec PhyWave KW2x        | 1 
 802.15.4 RasPi Transceiver | 1
 Micro-USB Cable            | 3
+ServoMotor                 | 1
