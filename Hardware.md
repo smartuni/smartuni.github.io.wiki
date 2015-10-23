@@ -14,8 +14,9 @@ ServoMotor                 |
 
  Component                 | Amount
 ---------------------------|--------------
-Atmel SAM R21 XPro         | 2
-PhyTec PhyWave KW2x        | 1 
+Atmel SAM R21 XPro         | 1
+PhyTec PhyWave KW2x        | 2 
 802.15.4 RasPi Transceiver | 1
 Micro-USB Cable            | 3
 ServoMotor                 | 1
+SoundSensor                | 1
