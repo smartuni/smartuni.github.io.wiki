@@ -10,6 +10,7 @@ PhyTec PhyWave KW2x        | 4
 Micro-USB Cable            | 4
 ServoMotor                 | 
 HDMI Kabel                 | 1
+Tastatur                   | 1
 
 ## Team SmartWindow
 
