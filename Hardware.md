@@ -6,9 +6,10 @@
 ---------------------------|--------------
 Atmel SAM R21 XPro         | 
 PhyTec PhyWave KW2x        | 4
-802.15.4 RasPi Transceiver | 
+802.15.4 RasPi Transceiver | 1
 Micro-USB Cable            | 4
 ServoMotor                 | 
+HDMI Kabel                 | 1
 
 ## Team SmartWindow
 
