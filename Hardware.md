@@ -5,9 +5,9 @@
  Component                 | Amount
 ---------------------------|--------------
 Atmel SAM R21 XPro         | 
-PhyTec PhyWave KW2x        | 4
+PhyTec PhyWave KW2x        | 5
 802.15.4 RasPi Transceiver | 1
-Micro-USB Cable            | 4
+Micro-USB Cable            | 5
 ServoMotor                 | 
 HDMI Kabel                 | 1
 
