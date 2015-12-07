@@ -9,6 +9,7 @@ PhyTec PhyWave KW2x        | 5
 802.15.4 RasPi Transceiver | 1
 Micro-USB Cable            | 5
 ServoMotor                 | 
+GasSensor                  | 2
 HDMI Kabel                 | 1
 
 ## Team SmartWindow
@@ -21,7 +22,6 @@ PhyTec PhyWave KW2x        | 2
 Micro-USB Cable            | 4
 ServoMotor                 | 1
 SoundSensor                | 1
-GasSensor MQ135            | 1
+GasSensor                  | 2
 Bread Board                | 1
-Raspi-Board + 16GB SD      | 1
 Patchkabel 1.5m            | 1
