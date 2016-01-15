@@ -14,6 +14,6 @@ Micro-USB Cable            | 1
  Component                 | Amount
 ---------------------------|--------------
 PhyTec PhyWave KW2x        | 1 
-Micro-USB Cable            | 2
+Micro-USB Cable            | 1
 ServoMotor                 | 1
 GasSensor                  | 1
