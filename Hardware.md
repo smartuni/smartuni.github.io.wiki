@@ -5,11 +5,11 @@
  Component                 | Amount
 ---------------------------|--------------
 Atmel SAM R21 XPro         | 
-PhyTec PhyWave KW2x        | 5
+PhyTec PhyWave KW2x        | 2
 802.15.4 RasPi Transceiver | 1
-Micro-USB Cable            | 5
+Micro-USB Cable            | 2
 ServoMotor                 | 
-GasSensor                  | 2
+GasSensor                  | 
 HDMI Kabel                 | 1
 
 ## Team SmartWindow
