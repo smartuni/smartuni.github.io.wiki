@@ -18,11 +18,10 @@ HDMI Kabel                 |
  Component                 | Amount
 ---------------------------|--------------
 Atmel SAM R21 XPro         | 0
-PhyTec PhyWave KW2x        | 2 
+PhyTec PhyWave KW2x        | 1 
 802.15.4 RasPi Transceiver | 1
-Micro-USB Cable            | 3
+Micro-USB Cable            | 2
 ServoMotor                 | 1
-SoundSensor                | 1
-GasSensor                  | 2
-Bread Board                | 1
-Patchkabel 1.5m            | 1
+SoundSensor                | 0
+GasSensor                  | 1
+Bread Board                | 0
