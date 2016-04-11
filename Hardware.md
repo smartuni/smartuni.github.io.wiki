@@ -9,6 +9,7 @@ Atmel samr21-xpro          | 1
 RasPi                      | 1
 802.15.4 RasPi Transceiver | 1
 Micro-USB Cable            | 3
+Keyboard                   | 2
 
 ## Team Environ.me (WiSe15/16)
 
