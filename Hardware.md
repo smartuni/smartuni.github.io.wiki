@@ -4,7 +4,7 @@
 
  Component                 | Amount
 ---------------------------|--------------
-PhyTec PhyWave KW2x        | 1 
+PhyTec PhyWave KW2x        | 2 
 Atmel samr21-xpro          | 1
 RasPi                      | 1
 802.15.4 RasPi Transceiver | 1
